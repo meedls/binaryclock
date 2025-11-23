@@ -1,0 +1,18 @@
+# Node modules
+node_modules/
+
+# Логи
+*.log
+npm-debug.log*
+
+# Среда разработки
+.env
+
+# Сборка node-gyp / C++ аддон
+build/
+*.node
+
+# OS/IDE файлы
+.DS_Store
+.vscode/
+.idea/
